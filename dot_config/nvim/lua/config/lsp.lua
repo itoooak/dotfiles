@@ -90,3 +90,5 @@ vim.lsp.config("ocamlformat", {})
 vim.lsp.enable("ocamlformat")
 
 vim.lsp.enable("gopls")
+
+vim.lsp.enable("expert")
